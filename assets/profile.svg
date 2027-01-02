@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 168" width="900" height="168">
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".5">
+      <stop stop-color="#0c162c"/>
+      <stop offset="1" stop-color="#103447"/>
+    </linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#78deef" opacity=".25"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="168" rx="14" fill="url(#sky)"/>
+  <rect x="450" width="432" height="168" fill="url(#grid)"/>
+  <g font-family="Arial, sans-serif">
+    <text x="38" y="79" font-size="48" font-weight="bold" letter-spacing="-1.6" fill="#f7fafc">Varun Muley</text>
+    <text x="40" y="118" font-size="15" fill="#78efdc">Senior Software Engineer | AI Integrations and Applied AI</text>
+  </g>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M456 86 H500 Q512 66 524 86 H549 L558 99 573 29 587 137 600 86 H619 Q635 55 653 86 H694" stroke="#68eed6" stroke-width="3.5"/>
+    <path d="M694 86 L750 36 H836 M694 86 H800 M694 86 L750 136 H836" stroke="#68eed6" stroke-width="2.8"/>
+    <path d="M750 36 L800 86 750 136 M750 36 V136" stroke="#79baff" stroke-width="2" opacity=".6"/>
+    <g fill="#112941" stroke="#79baff" stroke-width="3">
+      <circle cx="750" cy="36" r="7"/>
+      <circle cx="750" cy="136" r="7"/>
+      <circle cx="800" cy="86" r="7"/>
+    </g>
+  </g>
+  <g fill="#68eed6">
+    <circle cx="694" cy="86" r="8"/>
+    <circle cx="836" cy="36" r="5"/>
+    <circle cx="836" cy="136" r="5"/>
+  </g>
+</svg>
